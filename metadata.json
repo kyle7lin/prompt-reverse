@@ -1,0 +1,5 @@
+{
+  "name": "Gemini App Reverse Engineer",
+  "description": "Convert existing React apps or demo videos into high-quality, reusable Gemini prompts using AI analysis.",
+  "requestFramePermissions": []
+}
